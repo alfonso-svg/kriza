@@ -50,11 +50,6 @@ export const BF_POR_CAMPANA: BfRow[] = [
   { nombre: "Tráfico Frío · Test Ads", detalle: "Ad 104",        spend: "$10,23", compras: "7",  valor: "$255,34",   roas: "24,96×", cpa: "$1,46", ctr: "7,26%" },
 ]
 
-export const BF_POR_ANUNCIO: BfRow[] = [
-  { nombre: "Ad 104 · Colección · Black Friday", detalle: "3 campañas",       spend: "$87,50", compras: "40", valor: "$1.720,49", roas: "19,66×", cpa: "$2,19", ctr: "7,67%" },
-  { nombre: "Ad 105 · Catálogo · Black Friday",  detalle: "Tráfico Caliente", spend: "$9,18",  compras: "5",  valor: "$262,05",   roas: "28,55×", cpa: "$1,84", ctr: "4,99%" },
-]
-
 export const BF_TOTAL: BfRow = {
   nombre: "Total Black Friday", detalle: "", spend: "$96,68", compras: "45", valor: "$1.982,54", roas: "20,51×", cpa: "$2,15", ctr: "7,35%",
 }

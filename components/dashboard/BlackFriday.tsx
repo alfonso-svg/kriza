@@ -4,7 +4,7 @@ import Image from "next/image"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import {
   BF_PERIODO, BF_TITULAR, BF_BAJADA, BF_KPIS, BF_EMBUDO,
-  BF_POR_CAMPANA, BF_POR_ANUNCIO, BF_TOTAL, BF_CREATIVOS, type BfRow,
+  BF_POR_CAMPANA, BF_TOTAL, BF_CREATIVOS, type BfRow,
 } from "@/lib/data/blackFriday"
 
 function BfTable({ titulo, rows }: { titulo: string; rows: BfRow[] }) {
@@ -79,12 +79,6 @@ export function BlackFriday() {
                 Por campaña
               </p>
               <BfTable titulo="Campaña" rows={BF_POR_CAMPANA} />
-            </div>
-            <div>
-              <p className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground mb-2">
-                Por anuncio (unificado entre campañas)
-              </p>
-              <BfTable titulo="Anuncio" rows={BF_POR_ANUNCIO} />
             </div>
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground mb-2">
