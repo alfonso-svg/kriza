@@ -6,26 +6,6 @@
 // (ROXANA, DALILA-II, CARISSA, MIA-V, IVES, GALA, MORAN) y el 18 sep 30 pares de HERA.
 // La columna "Valor del inventario al final" vino en 0 en el export, por eso no se calcula capital en $.
 
-// Catálogo agotado: productos bloqueados por falta de stock sobre el total del catálogo.
-// Fuente: conteo manual de Alfonso (no sale del CSV de inventario). Agregar una fila por cada corte nuevo.
-export type CatalogoAgotadoRow = {
-  fecha:      string
-  bloqueados: number
-  total:      number
-  actual?:    boolean // corte más reciente
-}
-
-export const CATALOGO_AGOTADO: CatalogoAgotadoRow[] = [
-  { fecha: "2 sep", bloqueados: 191, total: 702 },
-  { fecha: "9 oct", bloqueados: 215, total: 654 },
-  { fecha: "2 nov", bloqueados: 521, total: 982, actual: true },
-]
-
-export const CATALOGO_AGOTADO_TITULAR = "El catálogo se desbordó. 53% agotado."
-
-export const CATALOGO_AGOTADO_BAJADA =
-  "En dos meses el catálogo pasó de 702 a 982 productos y los bloqueados casi se triplicaron (de 191 a 521). Más de la mitad del catálogo que alimenta los anuncios de catálogo (Ad 93, Ad 99 y Ad 100, el 97% de la inversión de octubre) está sin stock."
-
 export type CapitalMuertoRow = {
   modelo:   string
   pares:    number
