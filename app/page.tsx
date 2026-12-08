@@ -22,6 +22,7 @@ import { TablaNegocio } from "@/components/dashboard/TablaNegocio"
 import { EmbudoConversion } from "@/components/dashboard/EmbudoConversion"
 import { InventarioPar } from "@/components/dashboard/InventarioPar"
 import { BlackFriday } from "@/components/dashboard/BlackFriday"
+import { ColeccionVsBf } from "@/components/dashboard/ColeccionVsBf"
 import { ComprasRoasChart } from "@/components/charts/ComprasRoasChart"
 import { CarritosComprasChart } from "@/components/charts/CarritosComprasChart"
 import { ConversionWebChart } from "@/components/charts/ConversionWebChart"
@@ -531,6 +532,9 @@ export default function DashboardPage() {
           </p>
           <TopAds ads={adsNoviembre} />
         </div>
+
+        {/* Nueva colección vs Black Friday */}
+        <ColeccionVsBf />
 
         {/* Black Friday 2026 */}
         <BlackFriday />
