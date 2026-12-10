@@ -1,7 +1,6 @@
 "use client"
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { EmbudoTablaQuiebre } from "./EmbudoTablaQuiebre"
 import { EmbudoTablaMensual } from "./EmbudoTablaMensual"
 import { EMBUDO_TITULAR, EMBUDO_BAJADA } from "@/lib/data/embudo"
 
@@ -26,14 +25,6 @@ export function EmbudoConversion() {
             Embudo mensual
           </p>
           <EmbudoTablaMensual />
-        </div>
-
-        {/* Tabla 2 — dónde se rompe, la tabla importante */}
-        <div>
-          <p className="text-[11px] font-semibold uppercase tracking-wider mb-2" style={{ color: "#dc2626" }}>
-            Dónde se rompe exactamente
-          </p>
-          <EmbudoTablaQuiebre />
         </div>
 
       </CardContent>
